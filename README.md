@@ -1,2 +1,2 @@
 # python-lab
-A collection of cybersecurity, python, and networking projects built to showcase practical skills ahead of my placement year
+A command-line Python calculator that runs in a continuous loop until the user presses Enter on an empty operation prompt. It supports addition, subtraction, multiplication, division, and modulo operations while handling invalid numeric inputs (ValueError) and division or modulo by zero (ZeroDivisionError).
