@@ -41,7 +41,6 @@ def main():
         #exit immediately when the user presses Enter at the main menu
     
         if choice == "1":
-            passw = pw
             print(check_password_strength(pw))
         elif choice in ("2", "3"):
             text = pw
